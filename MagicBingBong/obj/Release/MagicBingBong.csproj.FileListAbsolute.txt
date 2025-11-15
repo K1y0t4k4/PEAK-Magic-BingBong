@@ -1,0 +1,6 @@
+D:\Projects\Mods\MagicBingBong\MagicBingBong\bin\Release\MagicBingBong.dll
+D:\Projects\Mods\MagicBingBong\MagicBingBong\bin\Release\MagicBingBong.pdb
+D:\Projects\Mods\MagicBingBong\MagicBingBong\obj\Release\MagicBingBong.csproj.AssemblyReference.cache
+D:\Projects\Mods\MagicBingBong\MagicBingBong\obj\Release\MagicBingBong.csproj.CoreCompileInputs.cache
+D:\Projects\Mods\MagicBingBong\MagicBingBong\obj\Release\MagicBingBong.dll
+D:\Projects\Mods\MagicBingBong\MagicBingBong\obj\Release\MagicBingBong.pdb
